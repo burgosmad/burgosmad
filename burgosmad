@@ -1,0 +1,40 @@
+# ¡Hola! Soy Andrea Burgos 👋
+
+Candidata a Investigadora en Ciencias de la Computación con experiencia en el **Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE)**.
+Me especializo en el desarrollo y optimización de algoritmos de Inteligencia Artificial, Lógica Difusa y Visión Computacional, conectando el rigor científico con implementaciones técnicas.
+
+[🔬 Mi Perfil en ResearchGate](https://researchgate.net/profile/Andrea-Burgos-2?ev=hdr_xprf&_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJwcm9maWxlVmVyaWZpY2F0aW9uIiwicHJldmlvdXNQYWdlIjoicHJvZmlsZSJ9fQ) 
+| [💼 Mi LinkedIn](https://www.linkedin.com/in/andrea-burgos-madrigal-4aa794a0/)
+
+---
+
+### 🚀 Áreas de Enfoque e Investigación
+* **Machine Learning Avanzado:** Selección de características no supervisada (*Unsupervised Feature Selection*) y optimización de arquitecturas profundas (*Deformable Convolutions*).
+* **Visión Computacional:** Análisis de movimiento humano, reconocimiento de actividades y generación de datasets controlados para entrenamiento de modelos.
+* **Sistemas Inteligentes:** Modelado matemático y ordenamiento mediante Lógica Difusa (*Fuzzy Logic*) aplicado al procesamiento de señales complejas.
+
+---
+
+### 🛠️ Toolbox Tecnológico
+* **Lenguajes:** Python, MATLAB, R, SQL
+* **Frameworks y Librerías:** PyTorch, TensorFlow, OpenCV, NumPy, Pandas, Scikit-Learn
+* **Herramientas de Desarrollo:** Git,  Linux/Bash, LaTeX
+
+---
+
+### 📂 Proyectos Destacados
+
+#### 🎥 [Human2 - Dataset de Actividad Humana](https://github.com)
+* **Descripción:** Dataset controlado diseñado para el análisis fino de acciones humanas (caminata y giros). 
+Incluye 15 videos por clase bajo condiciones estrictamente reguladas de iluminación, vestimenta y fondo, ideal para pruebas de robustez en modelos de visión computacional.
+* **Tecnologías:** Computer Vision, Data Collection, Video Processing.
+
+#### 🧮 [FuzzyOrdering & FuzzyOrder - Sistemas Difusos](https://github.com)
+* **Descripción:** Implementación de algoritmos basados en lógica difusa para el ordenamiento y toma de decisiones bajo criterios múltiples.
+Diseñado originalmente para procesar y clasificar señales con alto nivel de incertidumbre.
+* **Tecnologías:** MATLAB, Fuzzy Logic, Signal Processing.
+
+---
+
+### 📊 Estadísticas de GitHub
+![Estadísticas de Andrea](https://vercel.app)
